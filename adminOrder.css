@@ -1,0 +1,110 @@
+/* General Styles */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f4f9; /* Soft background color */
+  color: #333; /* Dark text color */
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  margin: 30px auto;
+  margin-top: 50px;
+  max-width: 92%; /* Center container and limit width */
+  padding: 20px;
+  background-color: #ffffff; /* White background for content */
+  border-radius: 8px; /* Rounded corners for container */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Message */
+.message {
+  background-color: #e7f1ff;
+  border: 1px solid #c0e0ff;
+  color: #1e70ff;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.message span {
+  font-size: 16px;
+}
+
+.message i {
+  cursor: pointer;
+  font-size: 16px;
+  color: #1e70ff;
+}
+
+/* Table */
+.display-orders h2 {
+  font-size: 16px;
+}
+.display-orders table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.display-orders th,
+.display-orders td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.display-orders thead {
+  font-size: 15px;
+  background-color: #333; /* Matching your primary color */
+  color: #ffffff;
+}
+
+.display-orders tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.display-orders tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+.display-orders td {
+  font-size: 16px;
+}
+
+.display-orders .empty {
+  text-align: center;
+  color: #888;
+  font-size: 16px;
+}
+
+/* Button Styles */
+.delete-btn {
+  color: #b91216;
+  text-decoration: none;
+  font-size: 12px;
+  padding: 2px 4px;
+  border-radius: 4px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #c4b274;
+  color: #e9d491;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+
+  .display-orders th,
+  .display-orders td {
+    padding: 8px;
+    font-size: 14px;
+  }
+}

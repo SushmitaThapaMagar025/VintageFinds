@@ -1,0 +1,103 @@
+/* General Styles */
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+h1,
+h2 {
+  color: #333; /* Main heading color */
+}
+p {
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Main Page Styles */
+
+.main-content {
+  flex: 1;
+}
+
+.main-content .mainPage {
+  background-size: cover;
+  background-position: center;
+  height: 200px; /* Adjust height as needed */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.main-content .mainPage .text {
+  background-color: rgba(
+    252,
+    252,
+    252,
+    0
+  ); /* Semi-transparent background for text */
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Featured Products Section */
+.main-content .featured-products {
+  text-align: center;
+}
+
+.main-content .featured-products h2 {
+  padding: 20px 50px;
+  text-align: center;
+}
+
+.main-content .featured-products .product-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* Space between product items */
+}
+
+.product-item {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 200px; /* Set a fixed width for product items */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.product-item img {
+  width: 100%; /* Responsive image */
+  height: auto;
+}
+
+.product-item .btn {
+  display: block;
+  background-color: #c4b274; /* Button background color */
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  border: none;
+  border-top: 1px solid #ddd;
+  transition: background-color 0.3s;
+}
+
+.product-item .btn:hover {
+  background-color: #dcc888; /* Darker shade on hover */
+}
+
+/* About Us Section */
+.about-us {
+  padding: 40px 20px;
+  background-color: white;
+  text-align: center;
+  border-radius: 8px;
+  margin: 40px; /* Space around the section */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
